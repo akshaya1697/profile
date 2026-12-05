@@ -45,8 +45,8 @@ These repositories and examples are **practice/lab projects** intended to demons
 
 ## Connect
 
-- LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/)
-- Email: **Add your professional email address**
+- LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/in/akshaya-poojary-57ba0814a/)
+- Email: akshaya1697@gmail.com
 
 ---
 
